@@ -1,0 +1,32 @@
+@"
+# Entorno virtual
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Resultados generados
+resultados/*.xlsx
+resultados/*.csv
+resultados/*.png
+
+# Informes
+*.docx
+*.pdf
+"@ | Set-Content .gitignore
